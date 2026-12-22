@@ -1,0 +1,1403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#c8372d">
+<meta name="description" content="Discover books, learning resources, stationery, and the Plus Two 2nd Year 12th Commerce Crash Course (CBSE, ISC, CHSE) at Guddu Book Store, CDA Sector-9, Cuttack, Odisha.">
+<title>Guddu Book Store | Books & Plus Two 2nd Year Commerce Crash Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #ffffff;
+  --bg2: #f8f6f4;
+  --panel: #ffffff;
+  --text: #1c1c1c;
+  --muted: #5a5a5a;
+  --accent: #c8372d;
+  --accent-dark: #a6261d;
+  --gold: #d9a043;
+  --line: rgba(28, 28, 28, 0.11);
+  --shadow: 0 20px 50px rgba(0, 0, 0, 0.09);
+  --glass: rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(255, 255, 255, 0.85);
+}
+
+body.dark {
+  --bg: #10131b;
+  --bg2: #161a24;
+  --panel: #1b202d;
+  --text: #f5f2eb;
+  --muted: #b0aea8;
+  --accent: #e05044;
+  --accent-dark: #c8372d;
+  --gold: #e7b968;
+  --line: rgba(255, 255, 255, 0.12);
+  --shadow: 0 22px 60px rgba(0, 0, 0, 0.35);
+  --glass: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.22);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 85px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+  overflow-x: hidden;
+  transition: background .35s ease, color .35s ease;
+}
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+img { max-width: 100%; display: block; }
+.serif { font-family: "Playfair Display", serif; }
+.wrap { width: min(1200px, 92%); margin: auto; }
+
+/* 3D ANIMATED PRELOADER */
+#loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: radial-gradient(circle at center, #1f1618 0%, #0d0d12 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  perspective: 1200px;
+  transition: opacity .8s ease, visibility .8s ease;
+}
+#loader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+.loader-book {
+  width: 78px;
+  height: 102px;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: loaderSpin 2.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+.loader-cover {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #c8372d, #8d2018);
+  border-radius: 4px 10px 10px 4px;
+  border-left: 6px solid #f5f2eb;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font: 800 2.3rem "Playfair Display", serif;
+  box-shadow: 0 0 35px rgba(200, 55, 45, 0.65);
+  backface-visibility: visible;
+}
+.loader-cover.back {
+  transform: translateZ(-16px) rotateY(180deg);
+  background: #233b3e;
+}
+.loader-pages {
+  position: absolute;
+  right: 2px;
+  top: 4px;
+  bottom: 4px;
+  width: 14px;
+  background: repeating-linear-gradient(90deg, #f5f2eb 0px, #d8d2c7 2px);
+  transform: rotateY(90deg) translateZ(7px);
+}
+@keyframes loaderSpin {
+  0% { transform: rotateY(0deg) rotateX(12deg) scale(1); }
+  50% { transform: rotateY(180deg) rotateX(-8deg) scale(1.12); }
+  100% { transform: rotateY(360deg) rotateX(12deg) scale(1); }
+}
+.loader-text {
+  color: #fff;
+  font: 700 1.05rem "Playfair Display", serif;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  animation: pulseLoader 1.4s ease-in-out infinite;
+}
+.loader-bar {
+  width: 210px;
+  height: 3px;
+  background: rgba(255,255,255,.15);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.loader-bar span {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #c8372d, #ffd27d);
+  animation: loadFill 1.8s ease forwards;
+}
+@keyframes pulseLoader { 0%,100%{opacity:.55;transform:scale(.97)} 50%{opacity:1;transform:scale(1.03)} }
+@keyframes loadFill { to { width: 100%; } }
+
+.eyebrow {
+  color: var(--accent);
+  font-size: .76rem;
+  font-weight: 800;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+.section { padding: 90px 0; position: relative; overflow: hidden; }
+.section-alt { background: var(--bg2); }
+.section-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 42px;
+}
+.section-head h2 {
+  font: 700 clamp(2.1rem, 4vw, 3.2rem)/1.1 "Playfair Display", serif;
+  margin: 8px 0 0;
+}
+.section-head p { color: var(--muted); max-width: 440px; line-height: 1.7; margin: 0; }
+
+.btn {
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 13px 26px;
+  font-weight: 700;
+  font-size: .88rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: .3s;
+}
+.btn:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(200,55,45,.22); }
+.primary { background: var(--accent); color: #fff; }
+.primary:hover { background: var(--accent-dark); }
+.outline { border-color: var(--line); color: var(--text); background: transparent; }
+.outline:hover { border-color: var(--accent); color: var(--accent); }
+.small { padding: 9px 16px; font-size: .78rem; }
+
+/* TOPBAR & NAV WITH 3D ROTATING ZOOM-IN BRAND */
+.topbar {
+  background: var(--accent);
+  color: #fff;
+  text-align: center;
+  padding: 9px 12px;
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+.topbar a {
+  text-decoration: underline;
+  font-weight: 800;
+  color: #ffe082;
+}
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner { height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+.brand { display: flex; align-items: center; gap: 12px; perspective: 900px; }
+.brand-mark {
+  width: 46px; height: 46px; border-radius: 12px;
+  background: linear-gradient(145deg, var(--accent), var(--accent-dark));
+  color: #fff; display: grid; place-items: center;
+  font: 800 1.45rem "Playfair Display";
+  box-shadow: 0 8px 20px rgba(200,55,45,.32);
+  transform-style: preserve-3d;
+  animation: brandMark3D 6s ease-in-out infinite;
+}
+@keyframes brandMark3D {
+  0%, 100% { transform: rotateY(0deg) scale(1); }
+  50% { transform: rotateY(360deg) scale(1.08); }
+}
+.brand-text-3d {
+  display: flex; flex-direction: column; transform-style: preserve-3d;
+  animation: brandTitleZoom 5s ease-in-out infinite;
+}
+.brand strong {
+  display: block; font: 800 1.22rem "Playfair Display", serif;
+  letter-spacing: .03em; text-shadow: 0 2px 10px rgba(200, 55, 45, 0.14);
+}
+.brand small {
+  display: block; color: var(--muted); font-size: .62rem;
+  letter-spacing: .16em; text-transform: uppercase; margin-top: 2px;
+}
+@keyframes brandTitleZoom {
+  0%, 100% { transform: perspective(600px) rotateX(0deg) scale(1); }
+  50% { transform: perspective(600px) rotateX(6deg) scale(1.045); }
+}
+
+.navlinks { display: flex; gap: 16px; align-items: center; }
+.navlinks a { font-size: .76rem; color: var(--muted); font-weight: 700; letter-spacing: .05em; transition: .2s; }
+.navlinks a:hover { color: var(--accent); transform: translateY(-1px); }
+.navlinks a.nav-highlight {
+  background: linear-gradient(90deg, #ffca28, #ff9800);
+  color: #141414;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(255, 152, 0, .3);
+}
+.navlinks a.nav-highlight:hover { color: #000; transform: scale(1.05); }
+.nav-actions { display: flex; align-items: center; gap: 8px; }
+.icon-btn {
+  width: 40px; height: 40px; border: 1px solid var(--line);
+  border-radius: 50%; background: var(--panel); color: var(--text);
+  display: grid; place-items: center; font-size: 1rem; transition: .25s;
+}
+.icon-btn:hover { border-color: var(--accent); color: var(--accent); transform: scale(1.06); }
+.icon-btn.playing { background: var(--accent); color: #fff; border-color: var(--accent); animation: soundPulse 1.6s infinite; }
+@keyframes soundPulse { 0%,100%{box-shadow:0 0 0 0 rgba(200,55,45,.4)} 50%{box-shadow:0 0 0 8px rgba(200,55,45,0)} }
+.hamb { display: none; }
+
+/* HERO WITH 3D ANIMATED HEADLINE & MOTION COLLAGE */
+.hero {
+  min-height: 670px; padding: 64px 0 82px; display: flex; align-items: center;
+  background: radial-gradient(circle at 80% 35%, rgba(200,55,45,.07), transparent 55%), linear-gradient(120deg, var(--bg) 55%, var(--bg2));
+  position: relative;
+}
+.hero-grid { display: grid; grid-template-columns: 1fr 1.05fr; align-items: center; gap: 46px; }
+.hero-title-3d { perspective: 1000px; margin: 16px 0 18px; }
+.hero h1 {
+  font: 800 clamp(3.1rem, 6vw, 5.2rem)/1.03 "Playfair Display", serif;
+  letter-spacing: -.03em; margin: 0; transform-style: preserve-3d;
+  animation: heroTitleFloat 5.5s ease-in-out infinite;
+}
+.hero h1 .great-3d {
+  display: inline-block; font-style: normal; color: var(--accent);
+  text-shadow: 0 4px 0 rgba(166, 38, 29, 0.22), 0 12px 26px rgba(200, 55, 45, 0.28);
+  animation: greatWord3D 3.6s ease-in-out infinite;
+}
+@keyframes heroTitleFloat { 0%, 100% { transform: translateZ(0px) rotateX(0deg); } 50% { transform: translateZ(20px) rotateX(4deg); } }
+@keyframes greatWord3D { 0%, 100% { transform: scale(1) rotateY(0deg) translateY(0); } 50% { transform: scale(1.08) rotateY(10deg) translateY(-4px); } }
+.hero-copy { font-size: 1.05rem; line-height: 1.75; color: var(--muted); max-width: 520px; }
+.typed { color: var(--accent); min-height: 30px; font-weight: 700; font-size: 1.02rem; margin: 18px 0 24px; }
+.cursor { display: inline-block; width: 2px; height: 1.1em; background: var(--accent); vertical-align: middle; animation: blink .8s infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.hero-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero-note { margin-top: 26px; display: flex; gap: 18px; flex-wrap: wrap; color: var(--muted); font-size: .82rem; font-weight: 600; }
+
+/* 3D MOTION COLLAGE */
+.hero-motion-stage { position: relative; height: 490px; perspective: 1400px; display: grid; place-items: center; }
+.collage-3d { position: relative; width: 100%; max-width: 520px; height: 440px; transform-style: preserve-3d; transition: transform 0.2s ease-out; }
+.collage-bg-photo {
+  position: absolute; inset: 28px 26px 32px 34px; border-radius: 26px; overflow: hidden;
+  box-shadow: 0 30px 65px rgba(0, 0, 0, 0.25); border: 1px solid rgba(255,255,255,.35); transform: translateZ(0px);
+}
+.collage-bg-photo img { width: 100%; height: 100%; object-fit: cover; filter: contrast(1.06) brightness(.94); transition: transform .8s ease; }
+.collage-3d:hover .collage-bg-photo img { transform: scale(1.07); }
+
+.float-book {
+  position: absolute; border-radius: 14px; padding: 20px 18px; color: #f7f4ef;
+  box-shadow: 0 24px 44px rgba(0, 0, 0, 0.34); display: flex; flex-direction: column;
+  justify-content: space-between; transform-style: preserve-3d;
+  transition: transform .35s ease, box-shadow .35s ease; border: 1px solid rgba(255,255,255,.16);
+}
+.float-book small { font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; opacity: .85; font-weight: 700; }
+.float-book strong { font: 800 1.25rem/1.15 "Playfair Display", serif; letter-spacing: .01em; }
+.fb-maroon { top: -10px; right: 0; width: 162px; height: 215px; background: linear-gradient(155deg, #8b3b3d, #5e2224); transform: translateZ(70px) rotateZ(7deg); animation: floatMaroon 5.4s ease-in-out infinite; }
+.fb-teal { bottom: -14px; left: 0; width: 175px; height: 218px; background: linear-gradient(155deg, #32595b, #1d3638); transform: translateZ(90px) rotateZ(-9deg); animation: floatTeal 6.1s ease-in-out infinite; }
+.fb-gold { bottom: -16px; right: 12px; width: 148px; height: 185px; background: linear-gradient(155deg, #b88b50, #7c5628); transform: translateZ(65px) rotateZ(8deg); animation: floatGold 5.8s ease-in-out infinite; }
+.float-sticker {
+  position: absolute; top: 44%; right: 18px; width: 112px; height: 112px; border-radius: 50%;
+  background: linear-gradient(135deg, #f2d57e, #d7b157); color: #1f1b13; display: grid; place-items: center;
+  text-align: center; font: 800 .72rem/1.3 "DM Sans", sans-serif; letter-spacing: .08em; text-transform: uppercase;
+  box-shadow: 0 18px 34px rgba(0,0,0,.22); transform: translateZ(110px) rotateZ(12deg); animation: floatSticker 4.8s ease-in-out infinite;
+}
+@keyframes floatMaroon { 0%,100% { transform: translateZ(70px) rotateZ(7deg) translateY(0px); } 50% { transform: translateZ(95px) rotateZ(4deg) translateY(-12px); } }
+@keyframes floatTeal { 0%,100% { transform: translateZ(90px) rotateZ(-9deg) translateY(0px); } 50% { transform: translateZ(115px) rotateZ(-6deg) translateY(-14px); } }
+@keyframes floatGold { 0%,100% { transform: translateZ(65px) rotateZ(8deg) translateY(0px); } 50% { transform: translateZ(88px) rotateZ(11deg) translateY(-10px); } }
+@keyframes floatSticker { 0%,100% { transform: translateZ(110px) rotateZ(12deg) scale(1); } 50% { transform: translateZ(130px) rotateZ(4deg) scale(1.07); } }
+
+/* ===================================================
+   STYLISH CRASH COURSE PROMO SECTION
+=================================================== */
+.crash-section {
+  background: linear-gradient(135deg, #071952 0%, #0b2c8a 52%, #07143b 100%);
+  color: #fff;
+  padding: 88px 0;
+  position: relative;
+  overflow: hidden;
+}
+.crash-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 82% 20%, rgba(255, 202, 40, 0.22), transparent 42%),
+              radial-gradient(circle at 12% 85%, rgba(200, 55, 45, 0.35), transparent 45%);
+  pointer-events: none;
+}
+.crash-card {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 26px;
+  padding: 42px;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45);
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 38px;
+  align-items: center;
+}
+.crash-top-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.crash-pill {
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+.cp-open { background: #c8372d; color: #fff; animation: pulseBadge 1.8s infinite; }
+.cp-loc { background: rgba(255,255,255,.15); color: #fff; border: 1px solid rgba(255,255,255,.25); }
+@keyframes pulseBadge { 0%,100%{transform:scale(1)} 50%{transform:scale(1.06)} }
+
+.crash-heading {
+  font: 800 clamp(2.4rem, 5vw, 4rem)/0.98 "DM Sans", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -.02em;
+  margin: 0;
+  color: #fff;
+  text-shadow: 0 6px 20px rgba(0,0,0,.35);
+}
+.crash-heading span {
+  display: block;
+  color: #ffd54f;
+  text-shadow: 0 4px 0 rgba(198, 120, 0, 0.45), 0 10px 24px rgba(0,0,0,.3);
+}
+.crash-sub-ribbon {
+  display: inline-block;
+  margin: 18px 0 14px;
+  background: #fff;
+  color: #0b2c8a;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font: 800 clamp(1.15rem, 2.2vw, 1.55rem) "Playfair Display", serif;
+  box-shadow: 0 10px 24px rgba(0,0,0,.25);
+  transform: rotate(-1.5deg);
+}
+.crash-sub-ribbon em { color: #c8372d; font-style: normal; }
+
+.board-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 14px 0 18px;
+}
+.board-badge {
+  padding: 7px 18px;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: .88rem;
+  letter-spacing: .06em;
+  box-shadow: 0 6px 14px rgba(0,0,0,.25);
+}
+.bb-cbse { background: #163a9b; color: #fff; border: 1px solid rgba(255,255,255,.35); }
+.bb-isc { background: #d8432e; color: #fff; }
+.bb-chse { background: #1b8a4e; color: #fff; }
+
+.batch-strip {
+  display: inline-block;
+  background: linear-gradient(90deg, #ffca28, #ffb300);
+  color: #111;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: .03em;
+  margin-bottom: 22px;
+  box-shadow: 0 8px 18px rgba(255, 179, 0, 0.35);
+}
+
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.subj-box {
+  background: rgba(255,255,255,.1);
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 12px;
+  padding: 14px 10px;
+  text-align: center;
+  transition: .3s;
+}
+.subj-box:hover { transform: translateY(-4px); background: rgba(255,255,255,.18); border-color: #ffd54f; }
+.subj-box .s-icon { font-size: 1.5rem; margin-bottom: 6px; display: block; }
+.subj-box strong { font-size: .8rem; line-height: 1.25; display: block; }
+
+.crash-perks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: .84rem;
+  font-weight: 700;
+  color: #e3f2fd;
+  margin-bottom: 24px;
+}
+.crash-perks span { display: inline-flex; align-items: center; gap: 6px; }
+
+.crash-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+.price-burst {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff3b0 0%, #ffca28 52%, #f57c00 100%);
+  color: #0b1c52;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 10px rgba(255, 202, 40, 0.22), 0 22px 48px rgba(0, 0, 0, 0.42);
+  animation: priceZoom 3s ease-in-out infinite;
+}
+@keyframes priceZoom {
+  0%, 100% { transform: scale(1) rotate(-3deg); }
+  50% { transform: scale(1.07) rotate(3deg); }
+}
+.price-burst .pb-top { font: 800 .95rem "Playfair Display", serif; text-transform: uppercase; letter-spacing: .06em; }
+.price-burst .pb-num { font: 900 3.7rem/0.95 "DM Sans", sans-serif; letter-spacing: -.04em; color: #081845; }
+.price-burst .pb-only {
+  background: #c8372d; color: #fff; font-size: .82rem; font-weight: 800;
+  padding: 4px 16px; border-radius: 999px; margin-top: 6px; letter-spacing: .08em; text-transform: uppercase;
+}
+
+.start-date-card {
+  background: #fff;
+  color: #141414;
+  border-radius: 14px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 270px;
+  box-shadow: 0 14px 30px rgba(0,0,0,.3);
+}
+.sdc-head {
+  background: #c8372d;
+  color: #fff;
+  padding: 7px;
+  font-size: .74rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.sdc-body { padding: 14px 16px; font: 800 1.45rem "Playfair Display", serif; color: #0b2c8a; }
+.sdc-body span { color: #c8372d; }
+
+.crash-urgency {
+  background: #c8372d;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: .85rem;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  width: 100%;
+  max-width: 270px;
+  box-shadow: 0 10px 24px rgba(200, 55, 45, 0.45);
+}
+.crash-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+}
+.btn-crash-call {
+  background: linear-gradient(90deg, #1b8a4e, #25d366);
+  color: #fff;
+  flex: 1;
+  min-width: 190px;
+  border-radius: 10px;
+  padding: 14px 20px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 12px 26px rgba(37, 211, 102, 0.35);
+  transition: .3s;
+}
+.btn-crash-call:hover { transform: translateY(-3px) scale(1.03); }
+.btn-crash-wa {
+  background: #ffd54f;
+  color: #0b1c52;
+  flex: 1;
+  min-width: 190px;
+  border-radius: 10px;
+  padding: 14px 20px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 12px 26px rgba(255, 213, 79, 0.3);
+  transition: .3s;
+}
+.btn-crash-wa:hover { transform: translateY(-3px) scale(1.03); }
+
+/* AUTO-SCROLLING BOOKS SECTION */
+.marquee-wrap {
+  overflow: hidden; position: relative; padding: 18px 0 30px;
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+.marquee-track { display: flex; gap: 24px; width: max-content; animation: scrollBooks 28s linear infinite; }
+.marquee-wrap:hover .marquee-track { animation-play-state: paused; }
+@keyframes scrollBooks { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.book-card {
+  width: 215px; flex-shrink: 0; background: var(--panel);
+  border: 1px solid var(--line); border-radius: 10px; padding: 12px;
+  text-align: center; position: relative; transition: transform .3s, box-shadow .3s;
+}
+.book-card:hover { transform: translateY(-7px); box-shadow: var(--shadow); border-color: var(--accent); }
+.badge-sale {
+  position: absolute; top: 18px; left: 18px; z-index: 2;
+  background: var(--accent); color: #fff; font-size: .68rem; font-weight: 800;
+  padding: 4px 8px; border-radius: 3px; letter-spacing: .04em;
+}
+.badge-free { background: #1c8549; }
+.book-card img { width: 100%; height: 245px; object-fit: cover; border-radius: 6px; margin-bottom: 12px; }
+.book-card h3 { font: 700 .98rem/1.3 "Playfair Display", serif; margin: 4px 0 6px; color: var(--text); }
+.price { font-size: .86rem; font-weight: 700; color: var(--text); margin-bottom: 10px; }
+.price s { color: var(--muted); font-weight: 500; margin-left: 6px; }
+.price .free-txt { color: #1c8549; font-weight: 800; }
+
+/* SPLIT STORY SECTION */
+.story-split { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.story-visual { position: relative; padding: 28px; }
+.story-visual::before {
+  content: ""; position: absolute; top: 0; left: 0; bottom: 40px; right: 40px;
+  border: 11px solid var(--accent); z-index: 0;
+}
+.story-visual img { position: relative; z-index: 1; width: 100%; height: 390px; object-fit: cover; box-shadow: var(--shadow); }
+.story-copy h2 { font: 700 clamp(2.4rem, 4vw, 3.3rem)/1.12 "Playfair Display", serif; margin: 10px 0 18px; }
+.story-copy p { color: var(--muted); line-height: 1.85; font-size: .98rem; }
+
+/* 3D ROTATING GALLERY GLASS EFFECT */
+.gallery-stage { height: 390px; display: grid; place-items: center; perspective: 1200px; overflow: hidden; position: relative; }
+.carousel-3d { width: 240px; height: 310px; position: relative; transform-style: preserve-3d; animation: rotate3d 22s linear infinite; }
+.gallery-stage:hover .carousel-3d { animation-play-state: paused; }
+@keyframes rotate3d { from { transform: rotateY(0deg); } to { transform: rotateY(360deg); } }
+.glass-card-3d {
+  position: absolute; inset: 0; border-radius: 20px; overflow: hidden;
+  background: var(--glass); border: 1px solid var(--glass-border);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18), inset 0 1px 0 rgba(255,255,255,.5);
+  display: flex; flex-direction: column; justify-content: flex-end; padding: 16px;
+}
+.glass-card-3d img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .9; transition: transform .5s; }
+.glass-card-3d:hover img { transform: scale(1.08); }
+.glass-card-3d .glass-caption {
+  position: relative; z-index: 2; background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px; padding: 10px 14px; color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,.45);
+}
+.glass-card-3d .glass-caption strong { display: block; font: 700 1rem "Playfair Display"; }
+.glass-card-3d .glass-caption small { font-size: .72rem; opacity: .92; }
+.glass-card-3d:nth-child(1) { transform: rotateY(0deg) translateZ(310px); }
+.glass-card-3d:nth-child(2) { transform: rotateY(60deg) translateZ(310px); }
+.glass-card-3d:nth-child(3) { transform: rotateY(120deg) translateZ(310px); }
+.glass-card-3d:nth-child(4) { transform: rotateY(180deg) translateZ(310px); }
+.glass-card-3d:nth-child(5) { transform: rotateY(240deg) translateZ(310px); }
+.glass-card-3d:nth-child(6) { transform: rotateY(300deg) translateZ(310px); }
+
+/* AUTO-SCROLLING REVIEWS */
+.review-track { display: flex; gap: 22px; width: max-content; animation: scrollBooks 32s linear infinite; }
+.marquee-wrap:hover .review-track { animation-play-state: paused; }
+.review-card {
+  width: 340px; flex-shrink: 0; background: var(--panel);
+  border: 1px solid var(--line); border-radius: 16px; padding: 26px; box-shadow: var(--shadow);
+}
+.stars { color: #e5a000; font-size: 1rem; letter-spacing: 2px; margin-bottom: 12px; }
+.review-card p { font-size: .92rem; line-height: 1.7; color: var(--muted); margin: 0 0 18px; }
+.reviewer strong { display: block; font: 700 1rem "Playfair Display"; }
+.reviewer small { color: var(--accent); font-size: .74rem; font-weight: 700; }
+
+/* TOOLS */
+.tools-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.tool { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+.tool h3 { font: 700 1.08rem "Playfair Display"; margin: 10px 0 6px; }
+.tool p { font-size: .82rem; color: var(--muted); line-height: 1.5; }
+.tool input, .tool textarea, .contact-form input, .contact-form textarea, .contact-form select {
+  width: 100%; border: 1px solid var(--line); background: var(--bg2); color: var(--text);
+  padding: 11px 13px; border-radius: 8px; outline: none; margin: 6px 0;
+}
+.tool-result { font-weight: 700; color: var(--accent); font-size: .85rem; margin: 8px 0; }
+.timer-display { font: 700 2rem "Playfair Display"; color: var(--accent); margin: 10px 0; }
+
+/* REQUEST & CONTACT */
+.request-box {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 18px;
+  padding: 34px; display: grid; grid-template-columns: .85fr 1.15fr; gap: 34px; box-shadow: var(--shadow);
+}
+.request-info { background: var(--accent); color: #fff; border-radius: 14px; padding: 30px; }
+.request-info h3 { font: 700 2rem "Playfair Display"; margin: 10px 0; }
+.request-info p { line-height: 1.7; color: rgba(255,255,255,.92); }
+.contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; }
+.contact-form label { font-size: .77rem; font-weight: 700; color: var(--muted); }
+.contact-form .full { grid-column: 1 / -1; }
+.contact-actions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 28px; }
+.action-card {
+  border-radius: 14px; padding: 24px; color: #fff; min-height: 155px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  transition: .3s; box-shadow: var(--shadow);
+}
+.action-card:hover { transform: translateY(-6px); }
+.red { background: linear-gradient(135deg, #c8372d, #8d2018); }
+.green { background: linear-gradient(135deg, #25d366, #128c7e); }
+.blue { background: linear-gradient(135deg, #3558b8, #203982); }
+.orange { background: linear-gradient(135deg, #d96b27, #a44914); }
+
+/* STYLISH 3D SLIDE-FLOATING SOCIAL & ACTION BUTTONS */
+.social-dock {
+  position: fixed; right: 16px; top: 50%; transform: translateY(-50%);
+  display: flex; flex-direction: column; gap: 10px; z-index: 130; perspective: 900px;
+}
+.dock-btn {
+  display: flex; align-items: center; gap: 11px; padding: 10px 20px 10px 14px;
+  border-radius: 999px; color: #fff; font: 800 .78rem "DM Sans", sans-serif;
+  letter-spacing: .08em; text-transform: uppercase; min-width: 168px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28); transform-style: preserve-3d;
+  transition: transform .35s cubic-bezier(.22, 1, .36, 1), box-shadow .35s ease;
+  animation: dockSlideIn .8s cubic-bezier(.22, 1, .36, 1) backwards, dockZoomFloat 4s ease-in-out infinite;
+}
+.dock-btn svg { width: 20px; height: 20px; fill: currentColor; flex-shrink: 0; }
+.dock-btn:hover { transform: translateX(-10px) translateZ(24px) scale(1.09) rotateY(-8deg) !important; box-shadow: 0 18px 34px rgba(0, 0, 0, 0.38); }
+.dock-ig { background: linear-gradient(90deg, #cf4060, #dc7443); border: 2px solid rgba(255, 255, 255, 0.92); animation-delay: 0.1s, 0s; }
+.dock-fb { background: linear-gradient(90deg, #5483ea, #6f94f0); animation-delay: 0.2s, 0.4s; }
+.dock-x { background: linear-gradient(90deg, #1f2430, #2b3242); border: 1px solid rgba(255,255,255,.15); animation-delay: 0.3s, 0.8s; }
+.dock-yt { background: linear-gradient(90deg, #d93829, #b92c20); animation-delay: 0.4s, 1.2s; }
+@keyframes dockSlideIn { from { opacity: 0; transform: translateX(80px) rotateY(-25deg); } to { opacity: 1; transform: translateX(0) rotateY(0deg); } }
+@keyframes dockZoomFloat { 0%, 100% { transform: translateX(0px) scale(1) translateZ(0px); } 50% { transform: translateX(-5px) scale(1.045) translateZ(10px); } }
+
+.action-dock {
+  position: fixed; right: 16px; bottom: 20px;
+  display: flex; flex-direction: column; gap: 10px; z-index: 130; perspective: 900px;
+}
+.pill-action {
+  display: flex; align-items: center; gap: 10px; padding: 12px 22px 12px 16px;
+  border-radius: 999px; color: #fff; font: 800 .9rem "DM Sans", sans-serif;
+  min-width: 185px; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28); transform-style: preserve-3d;
+  transition: transform .32s cubic-bezier(.22, 1, .36, 1), box-shadow .32s ease;
+  animation: pillZoomPulse 3.2s ease-in-out infinite;
+}
+.pill-action svg { width: 22px; height: 22px; fill: currentColor; flex-shrink: 0; }
+.pill-action:hover { transform: translateY(-4px) translateZ(20px) scale(1.08) !important; box-shadow: 0 18px 36px rgba(0, 0, 0, 0.36); }
+.pill-wa { background: linear-gradient(90deg, #5fcf6c, #68d474); animation-delay: 0s; }
+.pill-call { background: linear-gradient(90deg, #b83344, #c93b4d); animation-delay: 1.1s; }
+@keyframes pillZoomPulse { 0%, 100% { transform: scale(1) translateZ(0px); } 50% { transform: scale(1.055) translateZ(12px); } }
+
+/* FOOTER WITH GUDDU BACKDROP WATERMARK */
+.footer {
+  position: relative; overflow: hidden; background: #101114; color: #f5f2eb; padding: 78px 0 34px;
+}
+.footer-watermark {
+  position: absolute; left: 50%; top: 52%; transform: translate(-50%, -50%);
+  font: 800 clamp(6.5rem, 21vw, 17.5rem)/0.85 "Playfair Display", serif;
+  letter-spacing: 0.06em; color: rgba(255, 255, 255, 0.045);
+  white-space: nowrap; pointer-events: none; user-select: none; z-index: 0;
+}
+.footer > .wrap { position: relative; z-index: 1; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 35px; }
+.footer p, .footer a { color: #b2afa9; font-size: .84rem; line-height: 1.8; }
+.footer h4 { color: #e7b968; letter-spacing: .14em; font-size: .78rem; margin-bottom: 14px; }
+.footer a { display: block; margin: 6px 0; }
+.footer a:hover { color: #ff6b61; }
+
+.credit-bar {
+  border-top: 1px solid rgba(255,255,255,.12);
+  margin-top: 44px; padding-top: 28px;
+  display: flex; flex-direction: column; align-items: center; gap: 14px;
+  text-align: center; perspective: 900px;
+}
+.designer-3d-badge {
+  display: inline-block; padding: 12px 28px; border-radius: 999px;
+  background: linear-gradient(120deg, #c8372d, #ff6a4d, #c8372d);
+  background-size: 200% auto; color: #fff;
+  font: 800 .92rem "DM Sans", sans-serif;
+  letter-spacing: .12em; text-transform: uppercase;
+  box-shadow: 0 10px 30px rgba(200,55,45,.55), inset 0 1px 0 rgba(255,255,255,.45);
+  transform-style: preserve-3d;
+  animation: zoom3D 3.2s ease-in-out infinite, shineBg 4s linear infinite;
+}
+@keyframes zoom3D {
+  0%, 100% { transform: translateZ(0px) scale(1) rotateX(0deg); box-shadow: 0 10px 26px rgba(200,55,45,.45); }
+  50% { transform: translateZ(55px) scale(1.1) rotateX(8deg); box-shadow: 0 22px 48px rgba(255,95,70,.75); }
+}
+@keyframes shineBg { to { background-position: 200% center; } }
+
+.reveal { opacity: 0; transform: translateY(26px); transition: opacity .75s ease, transform .75s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+.toast {
+  position: fixed; bottom: 24px; left: 50%; transform: translate(-50%, 20px);
+  background: var(--accent); color: #fff; padding: 12px 20px; border-radius: 999px;
+  font-weight: 700; font-size: .82rem; z-index: 200; opacity: 0; pointer-events: none; transition: .3s;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+@media(max-width: 980px) {
+  .tools-grid, .contact-actions { grid-template-columns: repeat(2, 1fr); }
+  .hero-grid, .story-split, .request-box, .crash-card { grid-template-columns: 1fr; }
+  .subject-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-motion-stage { height: 420px; margin-top: 20px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media(max-width: 720px) {
+  .hamb { display: grid; }
+  .navlinks {
+    display: none; position: absolute; top: 78px; left: 0; right: 0;
+    background: var(--bg); padding: 18px 5%; border-bottom: 1px solid var(--line);
+    flex-direction: column; align-items: flex-start;
+  }
+  .navlinks.open { display: flex; }
+  .tools-grid, .contact-actions, .contact-form, .footer-grid { grid-template-columns: 1fr; }
+  .crash-card { padding: 26px 20px; }
+  .fb-maroon { width: 130px; height: 175px; }
+  .fb-teal { width: 135px; height: 175px; }
+  .fb-gold { width: 120px; height: 150px; }
+  .float-sticker { width: 88px; height: 88px; font-size: .62rem; }
+  .carousel-3d { transform: scale(.78); }
+  .gallery-stage { height: 320px; }
+  .designer-3d-badge { font-size: .74rem; padding: 10px 18px; }
+  .social-dock { top: auto; bottom: 130px; transform: none; right: 10px; gap: 7px; }
+  .dock-btn { min-width: auto; padding: 9px; justify-content: center; }
+  .dock-btn span { display: none; }
+  .action-dock { right: 10px; bottom: 14px; }
+  .pill-action { min-width: 155px; padding: 10px 16px; font-size: .8rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- 3D ANIMATED LOADER -->
+<div id="loader">
+  <div class="loader-book">
+    <div class="loader-cover">G</div>
+    <div class="loader-cover back">B</div>
+    <div class="loader-pages"></div>
+  </div>
+  <div class="loader-text">Guddu Book Store</div>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+<div class="topbar">🔥 ADMISSIONS OPEN: <a href="#crash-course">PLUS TWO 2ND YEAR COMMERCE CRASH COURSE — ONLY ₹999</a> &nbsp; ✦ &nbsp; CALL: 9937 466 519 / 8277754614</div>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#home">
+      <span class="brand-mark">G</span>
+      <span class="brand-text-3d">
+        <strong>GUDDU BOOK STORE</strong>
+        <small>Every page opens a new world</small>
+      </span>
+    </a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#home">HOME</a>
+      <a href="#crash-course" class="nav-highlight">★ CRASH COURSE ₹999</a>
+      <a href="#books">BOOKS</a>
+      <a href="#about">OUR STORY</a>
+      <a href="#gallery">3D GALLERY</a>
+      <a href="#reviews">REVIEWS</a>
+      <a href="#tools">FREE TOOLS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="musicToggle" title="Toggle Background Music">♪</button>
+      <button class="icon-btn" id="themeToggle" title="Toggle Dark/Light Mode">☾</button>
+      <button class="icon-btn hamb" id="hamb" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO WITH 3D ANIMATED HEADLINE & MOTION COLLAGE -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <div class="eyebrow">WELCOME TO YOUR NEXT CHAPTER</div>
+        <div class="hero-title-3d">
+          <h1>Find your next<br><em class="great-3d">great</em> read.</h1>
+        </div>
+        <p class="hero-copy">From curious young minds to lifelong learners, discover curated books, free reading picks, stationery, and Plus Two 2nd Year Commerce Crash Courses at Guddu Book Store.</p>
+        <div class="typed"><span id="typed"></span><span class="cursor"></span></div>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#crash-course">Join Crash Course ₹999 ↗</a>
+          <a class="btn outline" href="#books">Explore Books</a>
+        </div>
+        <div class="hero-note">
+          <span>✦ Free & Featured Reads</span>
+          <span>✦ Stationery & Academic</span>
+          <span>✦ CDA Sector-9, Cuttack</span>
+        </div>
+      </div>
+
+      <!-- 3D MOTION COLLAGE -->
+      <div class="hero-motion-stage reveal">
+        <div class="collage-3d" id="collage3D">
+          <div class="collage-bg-photo">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=85" alt="Warm sunlit bookstore shelves">
+          </div>
+          <div class="float-book fb-maroon">
+            <small>The Art Of</small>
+            <strong>IMAGINING<br>MORE</strong>
+            <small>Guddu Book Store</small>
+          </div>
+          <div class="float-book fb-teal">
+            <small>Discover</small>
+            <strong>WORLDS<br>WITHIN<br>WORDS</strong>
+            <small>Read • Learn • Grow</small>
+          </div>
+          <div class="float-book fb-gold">
+            <small>Chapter 01</small>
+            <strong>BEGIN<br>AGAIN</strong>
+            <small>Next Chapter</small>
+          </div>
+          <div class="float-sticker">
+            Read<br>More<br>Live More
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STYLISH CRASH COURSE FEATURE SECTION (FROM POSTER) -->
+  <section class="crash-section" id="crash-course">
+    <div class="wrap">
+      <div class="crash-card reveal">
+        <div class="crash-left">
+          <div class="crash-top-pills">
+            <span class="crash-pill cp-open">⚡ Admissions Open</span>
+            <span class="crash-pill cp-loc">📍 Sector 9, CDA</span>
+          </div>
+          <h2 class="crash-heading">CRASH<span>COURSE</span></h2>
+          <div class="crash-sub-ribbon">Plus Two <em>2nd Year</em></div>
+
+          <div class="board-badges">
+            <span class="board-badge bb-cbse">🎓 CBSE</span>
+            <span class="board-badge bb-isc">📖 ISC</span>
+            <span class="board-badge bb-chse">🏛️ CHSE</span>
+          </div>
+
+          <div class="batch-strip">12th Commerce Batch 📈</div>
+
+          <div class="subject-grid">
+            <div class="subj-box">
+              <span class="s-icon">📒</span>
+              <strong>Accountancy</strong>
+            </div>
+            <div class="subj-box">
+              <span class="s-icon">📊</span>
+              <strong>Business Studies</strong>
+            </div>
+            <div class="subj-box">
+              <span class="s-icon">🧮</span>
+              <strong>Economics</strong>
+            </div>
+            <div class="subj-box">
+              <span class="s-icon">✍️</span>
+              <strong>All Subjects Covered</strong>
+            </div>
+          </div>
+
+          <div class="crash-perks">
+            <span>✅ Expert Guidance</span>
+            <span>✅ Complete Revision</span>
+            <span>✅ Board Exam Focus</span>
+          </div>
+
+          <div class="crash-cta-row">
+            <a class="btn-crash-call" href="tel:+918277754614">📞 Call Now: 8277754614</a>
+            <a class="btn-crash-wa" href="https://wa.me/8277754614?text=Hello%20Guddu%20Book%20Store!%20I%20want%20to%20book%20my%20seat%20for%20the%20Plus%20Two%202nd%20Year%2012th%20Commerce%20Crash%20Course%20(Rs.%20999)." target="_blank" rel="noopener">💬 Grab Your Seat on WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="crash-right">
+          <div class="price-burst">
+            <div class="pb-top">Only Rs</div>
+            <div class="pb-num">₹999</div>
+            <div class="pb-only">Only</div>
+          </div>
+
+          <div class="start-date-card">
+            <div class="sdc-head">📅 Batch Starts</div>
+            <div class="sdc-body"><span>1st</span> January</div>
+          </div>
+
+          <div class="crash-urgency">
+            📣 Limited Seats!<br>
+            <small style="font-weight:600;text-transform:none;letter-spacing:0">Hurry up, grab the seat before seats are full.</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTO-SCROLLING BOOKS & FREE BOOKS SECTION -->
+  <section class="section section-alt" id="books">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">CURATED SHELF • AUTO SCROLLING</div>
+          <h2>Featured & Free Books</h2>
+        </div>
+        <p>Hover over any book to pause the scroll. Click any title to enquire directly on WhatsApp or via our form.</p>
+      </div>
+    </div>
+    <div class="marquee-wrap">
+      <div class="marquee-track" id="bookTrack">
+        <div class="book-card">
+          <span class="badge-sale badge-free">FREE</span>
+          <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=500&q=80" alt="Book cover">
+          <h3>The Art of Quiet Reading</h3>
+          <div class="price"><span class="free-txt">FREE eBook</span> <s>Rs. 299.00</s></div>
+          <button class="btn primary small ask-book" data-book="The Art of Quiet Reading (FREE)">Get Free Copy</button>
+        </div>
+        <div class="book-card">
+          <span class="badge-sale">20% OFF</span>
+          <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=500&q=80" alt="Book cover">
+          <h3>100 Facts Animal Life</h3>
+          <div class="price">Rs. 399.00 <s>Rs. 499.00</s></div>
+          <button class="btn outline small ask-book" data-book="100 Facts Animal Life">Enquire ↗</button>
+        </div>
+        <div class="book-card">
+          <span class="badge-sale badge-free">FREE</span>
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=500&q=80" alt="Book cover">
+          <h3>Classic Short Stories</h3>
+          <div class="price"><span class="free-txt">FREE Read</span> <s>Rs. 199.00</s></div>
+          <button class="btn primary small ask-book" data-book="Classic Short Stories (FREE)">Get Free Copy</button>
+        </div>
+        <div class="book-card">
+          <span class="badge-sale">20% OFF</span>
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=500&q=80" alt="Book cover">
+          <h3>100 Facts Exploring Space</h3>
+          <div class="price">Rs. 399.00 <s>Rs. 499.00</s></div>
+          <button class="btn outline small ask-book" data-book="100 Facts Exploring Space">Enquire ↗</button>
+        </div>
+        <div class="book-card">
+          <span class="badge-sale badge-free">FREE</span>
+          <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=500&q=80" alt="Book cover">
+          <h3>Student Study Planner</h3>
+          <div class="price"><span class="free-txt">FREE Guide</span> <s>Rs. 149.00</s></div>
+          <button class="btn primary small ask-book" data-book="Student Study Planner (FREE)">Get Free Copy</button>
+        </div>
+        <div class="book-card">
+          <span class="badge-sale">25% OFF</span>
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=500&q=80" alt="Book cover">
+          <h3>Atomic Habits</h3>
+          <div class="price">Rs. 449.00 <s>Rs. 599.00</s></div>
+          <button class="btn outline small ask-book" data-book="Atomic Habits">Enquire ↗</button>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:10px">
+      <a href="#request" class="btn primary">View All & Request a Book</a>
+    </div>
+  </section>
+
+  <!-- OUR STORY -->
+  <section class="section" id="about">
+    <div class="wrap story-split">
+      <div class="story-visual reveal">
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1000&q=85" alt="Contemporary bookstore shelves">
+      </div>
+      <div class="story-copy reveal">
+        <div class="eyebrow">A PLACE FOR CURIOUS MINDS</div>
+        <h2>Our Story</h2>
+        <p>Guddu Book Store is a story of passion—a passion for books and for creating a bright, welcoming space in CDA Sector-9, Cuttack where every book-lover can spend time discovering stories, academic resources, and stationery in complete serenity.</p>
+        <p>Whether you are choosing your next bestseller, helping a child spark a love for reading, or preparing for board exams with our Commerce Crash Course, we make sure every visit feels inspiring.</p>
+        <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
+          <a href="#contact" class="btn primary">Visit Our Store</a>
+          <a href="tel:+918277754614" class="btn outline">Call 8277754614</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D ROTATING GALLERY GLASS EFFECT -->
+  <section class="section section-alt" id="gallery">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">INTERACTIVE 3D GLASS SHOWCASE</div>
+          <h2>3D Rotating Gallery</h2>
+        </div>
+        <p>Experience our frosted glass-effect 3D carousel. Hover anywhere on the gallery to pause rotation and inspect each space.</p>
+      </div>
+      <div class="gallery-stage">
+        <div class="carousel-3d">
+          <div class="glass-card-3d">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=600&q=80" alt="Bookshop">
+            <div class="glass-caption"><strong>The Book Nook</strong><small>Curated Fiction & Classics</small></div>
+          </div>
+          <div class="glass-card-3d">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=600&q=80" alt="Library">
+            <div class="glass-caption"><strong>Knowledge Aisles</strong><small>Academic & Exam Prep</small></div>
+          </div>
+          <div class="glass-card-3d">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=600&q=80" alt="Books">
+            <div class="glass-caption"><strong>Stories to Explore</strong><small>New Arrivals Weekly</small></div>
+          </div>
+          <div class="glass-card-3d">
+            <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=600&q=80" alt="Kids">
+            <div class="glass-caption"><strong>Young Readers</strong><small>Kids & Activity Books</small></div>
+          </div>
+          <div class="glass-card-3d">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=600&q=80" alt="Stationery">
+            <div class="glass-caption"><strong>Fine Stationery</strong><small>Notebooks & Essentials</small></div>
+          </div>
+          <div class="glass-card-3d">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=600&q=80" alt="Reading">
+            <div class="glass-caption"><strong>Quiet Chapters</strong><small>Timeless Literature</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTO-SCROLLING REVIEWS -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">LOVED BY READERS</div>
+          <h2>Customer Reviews</h2>
+        </div>
+        <p>See what students, parents, and book lovers across Cuttack say about their experience at Guddu Book Store.</p>
+      </div>
+    </div>
+    <div class="marquee-wrap">
+      <div class="review-track" id="reviewTrack">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Best place in CDA Sector-9 for both academic textbooks and fiction novels. Super helpful staff and quick stock availability!"</p>
+          <div class="reviewer"><strong>Subham Mohanty</strong><small>Verified Reader · Cuttack</small></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"My kids love the colourful 100 Facts series and activity books here. Always clean, bright, and well-organized."</p>
+          <div class="reviewer"><strong>Priyanka Nayak</strong><small>Parent · CDA Sector-9</small></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Found every competitive exam guide and stationery item I needed in one stop. Highly recommended for students."</p>
+          <div class="reviewer"><strong>Rakesh Behera</strong><small>Student · Cuttack</small></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Lovely ambience and thoughtful book recommendations. Their free reading starter picks are a wonderful touch!"</p>
+          <div class="reviewer"><strong>Ananya Das</strong><small>Book Lover · Odisha</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREE TOOLS -->
+  <section class="section section-alt" id="tools">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">EXTRA UTILITIES</div>
+          <h2>Free Tools for Readers</h2>
+        </div>
+        <p>Simple, built-in tools to plan your reading time and focus sessions—no sign-in required.</p>
+      </div>
+      <div class="tools-grid">
+        <div class="tool reveal">
+          <h3>⏱️ Reading-time Calculator</h3>
+          <p>Estimate reading time at 250 words/min.</p>
+          <input id="words" type="number" min="0" value="1500">
+          <div class="tool-result" id="readingResult">About 6 minutes</div>
+        </div>
+        <div class="tool reveal">
+          <h3>✍️ Word Counter</h3>
+          <p>Count words & characters in your notes.</p>
+          <textarea id="wordText" rows="2" placeholder="Start typing..."></textarea>
+          <div class="tool-result" id="wordResult">0 words · 0 characters</div>
+        </div>
+        <div class="tool reveal">
+          <h3>🍅 25-Min Study Timer</h3>
+          <div class="timer-display" id="timer">25:00</div>
+          <button class="btn primary small" id="timerStart">Start</button>
+          <button class="btn outline small" id="timerReset">Reset</button>
+        </div>
+        <div class="tool reveal">
+          <h3>🎯 Daily Reading Goal</h3>
+          <input id="goal" type="number" min="1" value="20" placeholder="Goal pages">
+          <input id="done" type="number" min="0" value="0" placeholder="Pages read">
+          <div class="tool-result" id="goalResult">0 / 20 pages · 0%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REQUEST & CONTACT -->
+  <section class="section" id="request">
+    <div class="wrap">
+      <div class="request-box reveal">
+        <div class="request-info">
+          <div class="eyebrow" style="color:#ffd8d5">BOOK ASSISTANCE</div>
+          <h3>Looking for a specific book?</h3>
+          <p>Send us the title, author, subject, or stationery item. Submitting this form will open WhatsApp directly with your request ready to send to <strong>8277754614</strong>.</p>
+          <p style="margin-top:20px"><strong>📍 CDA Sector-9, Cuttack, Odisha 753014</strong><br><strong>📞 Books: +91 82777 54614</strong><br><strong>🎓 Crash Course: +91 99374 66519</strong></p>
+        </div>
+        <form class="contact-form" id="bookForm">
+          <div><label>Your Name</label><input name="name" required placeholder="Enter your name"></div>
+          <div><label>Phone Number</label><input name="phone" required placeholder="Your contact number"></div>
+          <div class="full"><label>Book / Item Name</label><input name="item" id="bookItem" required placeholder="Title, author, class, or stationery item"></div>
+          <div class="full"><label>Details</label><textarea name="details" rows="3" placeholder="Edition, quantity, or notes..."></textarea></div>
+          <div class="full"><button class="btn primary" type="submit">Send on WhatsApp ↗</button></div>
+        </form>
+      </div>
+
+      <div class="contact-actions" id="contact">
+        <a class="action-card red" href="tel:+918277754614"><span>☎</span><div><strong>CALL NOW</strong><br><small>+91 82777 54614 ↗</small></div></a>
+        <a class="action-card green" href="https://wa.me/918277754614?text=Hello%20Guddu%20Book%20Store!%20I%20would%20like%20to%20enquire%20about%20books." target="_blank" rel="noopener"><span>◉</span><div><strong>WHATSAPP US</strong><br><small>Chat on 8277754614 ↗</small></div></a>
+        <a class="action-card blue" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/place/GUDDU+BOOK+STORE/@20.4798851,85.8349001,17z/data=!4m17!1m10!3m9!1s0x3a19116dea52f223:0x5d890261e480bccc!2sGUDDU+BOOK+STORE!8m2!3d20.4800395!4d85.8349176!10e5!14m1!1BCgIgAQ!16s%2Fg%2F11p2wprwmt!3m5!1s0x3a19116dea52f223:0x5d890261e480bccc!8m2!3d20.4800395!4d85.8349176!16s%2Fg%2F11p2wprwmt?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"><span>➤</span><div><strong>GET DIRECTIONS</strong><br><small>Google Maps location ↗</small></div></a>
+        <a class="action-card orange" href="#crash-course"><span>🎓</span><div><strong>CRASH COURSE</strong><br><small>12th Commerce ₹999 ↗</small></div></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 3D SLIDE-FLOATING SOCIAL DOCK -->
+<aside class="social-dock" aria-label="Social Media Links">
+  <a class="dock-btn dock-ig" href="https://instagram.com/" target="_blank" rel="noopener" title="Instagram">
+    <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+    <span>Instagram</span>
+  </a>
+  <a class="dock-btn dock-fb" href="https://facebook.com/" target="_blank" rel="noopener" title="Facebook">
+    <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    <span>Facebook</span>
+  </a>
+  <a class="dock-btn dock-x" href="https://x.com/" target="_blank" rel="noopener" title="X (Twitter)">
+    <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    <span>X (Twitter)</span>
+  </a>
+  <a class="dock-btn dock-yt" href="https://youtube.com/" target="_blank" rel="noopener" title="YouTube">
+    <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+    <span>YouTube</span>
+  </a>
+</aside>
+
+<!-- 3D FLOATING WHATSAPP CHAT & CALL STORE PILL BUTTONS -->
+<div class="action-dock">
+  <a class="pill-action pill-wa" href="https://wa.me/918277754614?text=Hello%20Guddu%20Book%20Store!%20I%20would%20like%20to%20chat%20about%20books." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.96L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.89 9.89zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+    <span>WhatsApp Chat</span>
+  </a>
+  <a class="pill-action pill-call" href="tel:+918277754614">
+    <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    <span>Call Store</span>
+  </a>
+</div>
+
+<footer class="footer">
+  <div class="footer-watermark" aria-hidden="true">GUDDU</div>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand">
+          <span class="brand-mark">G</span>
+          <span><strong style="color:#fff">GUDDU BOOK STORE</strong><small style="color:#aaa">Every page opens a new world</small></span>
+        </div>
+        <p style="max-width:290px;margin-top:14px">Your neighbourhood destination in Cuttack for books, free reading resources, academic guides, stationery, and Plus Two 2nd Year Commerce Crash Courses.</p>
+      </div>
+      <div>
+        <h4>EXPLORE</h4>
+        <a href="#home">Home</a>
+        <a href="#crash-course">Crash Course (₹999)</a>
+        <a href="#books">Featured & Free Books</a>
+        <a href="#about">Our Story</a>
+      </div>
+      <div>
+        <h4>DISCOVER</h4>
+        <a href="#gallery">3D Glass Gallery</a>
+        <a href="#reviews">Customer Reviews</a>
+        <a href="#tools">Free Tools</a>
+      </div>
+      <div>
+        <h4>CONTACT & LOCATION</h4>
+        <p>CDA Sector-9, Cuttack<br>Odisha 753014</p>
+        <a href="tel:+918277754614">Crash Course: 9937 466 519</a>
+        <a href="tel:+918277754614">Books Call: +91 82777 54614</a>
+        <a target="_blank" rel="noopener" href="https://wa.me/918277754614">WhatsApp: 8277754614 ↗</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/place/GUDDU+BOOK+STORE/@20.4798851,85.8349001,17z/data=!4m17!1m10!3m9!1s0x3a19116dea52f223:0x5d890261e480bccc!2sGUDDU+BOOK+STORE!8m2!3d20.4800395!4d85.8349176!10e5!14m1!1BCgIgAQ!16s%2Fg%2F11p2wprwmt!3m5!1s0x3a19116dea52f223:0x5d890261e480bccc!8m2!3d20.4800395!4d85.8349176!16s%2Fg%2F11p2wprwmt?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D">Open Google Maps ↗</a>
+      </div>
+    </div>
+
+    <div class="credit-bar">
+      <div class="designer-3d-badge">CRAFTED AND DESIGNED BY S K DAS &nbsp;·&nbsp; 8277754614</div>
+      <span style="color:#999;font-size:.78rem">© <span id="year"></span> Guddu Book Store. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+$("#year").textContent = new Date().getFullYear();
+
+// 3D PRELOADER HIDE
+window.addEventListener("load", () => {
+  setTimeout(() => { $("#loader").classList.add("hidden"); }, 1650);
+});
+
+// WEB AUDIO API SOUND & BACKGROUND MUSIC ENGINE
+let audioCtx = null, bgInterval = null, musicOn = false;
+function initAudio() {
+  if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  if (audioCtx.state === "suspended") audioCtx.resume();
+}
+function playClickSound() {
+  try {
+    initAudio();
+    const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+    osc.type = "sine";
+    osc.frequency.setValueAtTime(560, audioCtx.currentTime);
+    osc.frequency.exponentialRampToValueAtTime(840, audioCtx.currentTime + 0.08);
+    gain.gain.setValueAtTime(0.06, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.16);
+    osc.connect(gain); gain.connect(audioCtx.destination);
+    osc.start(); osc.stop(audioCtx.currentTime + 0.17);
+  } catch (e) {}
+}
+function startAmbientMusic() {
+  initAudio();
+  if (bgInterval) return;
+  const notes = [261.63, 329.63, 392.00, 493.88, 392.00, 329.63];
+  let idx = 0;
+  bgInterval = setInterval(() => {
+    if (!musicOn || !audioCtx) return;
+    const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+    osc.type = "triangle";
+    osc.frequency.setValueAtTime(notes[idx % notes.length], audioCtx.currentTime);
+    gain.gain.setValueAtTime(0.025, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.0005, audioCtx.currentTime + 1.8);
+    osc.connect(gain); gain.connect(audioCtx.destination);
+    osc.start(); osc.stop(audioCtx.currentTime + 1.85);
+    idx++;
+  }, 1100);
+}
+$("#musicToggle").addEventListener("click", () => {
+  musicOn = !musicOn;
+  $("#musicToggle").classList.toggle("playing", musicOn);
+  if (musicOn) { startAmbientMusic(); showToast("Ambient music ON ♪"); }
+  else { clearInterval(bgInterval); bgInterval = null; showToast("Music paused"); }
+});
+document.addEventListener("click", e => {
+  if (e.target.closest("a, button, .book-card, .glass-card-3d, .action-card, .subj-box")) playClickSound();
+});
+
+// 3D MOUSE PARALLAX FOR COLLAGE
+const collage = $("#collage3D");
+if (collage) {
+  document.querySelector(".hero-motion-stage").addEventListener("mousemove", e => {
+    const r = e.currentTarget.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    collage.style.transform = `rotateY(${x * 20}deg) rotateX(${-y * 16}deg)`;
+  });
+  document.querySelector(".hero-motion-stage").addEventListener("mouseleave", () => {
+    collage.style.transform = "rotateY(0deg) rotateX(0deg)";
+  });
+}
+
+// Duplicate marquee items
+["#bookTrack", "#reviewTrack"].forEach(sel => {
+  const el = $(sel);
+  if (el) el.innerHTML += el.innerHTML;
+});
+
+// Typing animation
+const lines = ["Read beyond the ordinary.", "12th Commerce Crash Course — Only ₹999!", "CDA Sector-9, Cuttack's favourite book stop."];
+let li = 0, ci = 0, del = false;
+function type() {
+  const el = $("#typed"), w = lines[li];
+  el.textContent = w.slice(0, ci);
+  if (!del && ci < w.length) { ci++; setTimeout(type, 65); }
+  else if (!del) { del = true; setTimeout(type, 1500); }
+  else if (ci > 0) { ci--; setTimeout(type, 30); }
+  else { del = false; li = (li + 1) % lines.length; setTimeout(type, 300); }
+}
+type();
+
+// Theme toggle & mobile menu
+$("#themeToggle").addEventListener("click", () => {
+  document.body.classList.toggle("dark");
+  $("#themeToggle").textContent = document.body.classList.contains("dark") ? "☼" : "☾";
+});
+$("#hamb").addEventListener("click", () => $("#navlinks").classList.toggle("open"));
+$$(".navlinks a").forEach(a => a.addEventListener("click", () => $("#navlinks").classList.remove("open")));
+
+// Toast & Book Enquiry autofill
+function showToast(msg) {
+  const t = $("#toast"); t.textContent = msg; t.classList.add("show");
+  clearTimeout(window._tt); window._tt = setTimeout(() => t.classList.remove("show"), 2600);
+}
+$$(".ask-book").forEach(btn => btn.addEventListener("click", () => {
+  $("#bookItem").value = btn.dataset.book;
+  $("#request").scrollIntoView({ behavior: "smooth" });
+  showToast("Added to enquiry form!");
+}));
+$("#bookForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  const msg = `Hello Guddu Book Store!%0AName: ${encodeURIComponent(fd.get("name"))}%0APhone: ${encodeURIComponent(fd.get("phone"))}%0ABook/Item: ${encodeURIComponent(fd.get("item"))}%0ADetails: ${encodeURIComponent(fd.get("details") || "N/A")}`;
+  window.open(`https://wa.me/918277754614?text=${msg}`, "_blank");
+  showToast("Opening WhatsApp enquiry...");
+  e.target.reset();
+});
+
+// Free Tools
+const calcRead = () => {
+  const mins = Math.ceil(Math.max(0, Number($("#words").value) || 0) / 250);
+  $("#readingResult").textContent = `About ${mins} minute${mins === 1 ? "" : "s"}`;
+};
+$("#words").addEventListener("input", calcRead);
+$("#wordText").addEventListener("input", () => {
+  const s = $("#wordText").value.trim();
+  $("#wordResult").textContent = `${s ? s.split(/\s+/).length : 0} words · ${$("#wordText").value.length} characters`;
+});
+let rem = 1500, tInt = null;
+const showT = () => { $("#timer").textContent = `${String(Math.floor(rem / 60)).padStart(2, "0")}:${String(rem % 60).padStart(2, "0")}`; };
+$("#timerStart").onclick = () => {
+  if (tInt) { clearInterval(tInt); tInt = null; $("#timerStart").textContent = "Resume"; return; }
+  $("#timerStart").textContent = "Pause";
+  tInt = setInterval(() => { rem--; showT(); if (rem <= 0) { clearInterval(tInt); tInt = null; $("#timerStart").textContent = "Start"; showToast("Focus session complete!"); } }, 1000);
+};
+$("#timerReset").onclick = () => { clearInterval(tInt); tInt = null; rem = 1500; showT(); $("#timerStart").textContent = "Start"; };
+const updateGoal = () => {
+  const g = Math.max(1, Number($("#goal").value) || 1), d = Math.max(0, Number($("#done").value) || 0);
+  $("#goalResult").textContent = `${d} / ${g} pages · ${Math.min(100, Math.round(d / g * 100))}%`;
+};
+$("#goal").addEventListener("input", updateGoal);
+$("#done").addEventListener("input", updateGoal);
+
+// Reveal on scroll
+const obs = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("visible"); obs.unobserve(e.target); }
+}), { threshold: 0.1 });
+$$(".reveal").forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
